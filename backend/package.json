@@ -1,0 +1,20 @@
+{
+  "name": "customerlabs-backend",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+  "dev": "nodemon src/server.js",
+  "start": "node src/server.js"
+},
+  "dependencies": {
+    "@fortawesome/free-solid-svg-icons": "^7.3.1",
+    "@fortawesome/react-fontawesome": "^3.5.0",
+    "cors": "^2.8.6",
+    "dotenv": "^16.6.1",
+    "express": "^4.22.3",
+    "mongoose": "^8.24.12"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
